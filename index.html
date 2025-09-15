@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flexbox Sketch Pad</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="left">
+      <h1>Flexbox Etch-A-Sketch</h1>
+    </div>
+    <div class="right">
+      <button id="resizeBtn" title="Change grid density (max 100)">New Grid…</button>
+      <button id="clearBtn" class="secondary" title="Clear the sketch (keep grid)">Clear</button>
+      <label><input type="checkbox" id="randomColors" /> Random colors</label>
+      <label><input type="checkbox" id="progressiveDarken" checked /> Progressive darken (×10 hovers)</label>
+    </div>
+  </div>
+
+  <div id="grid" class="container" aria-label="Sketch grid" role="grid"></div>
+
+  <p class="footer-note">Tip: If the grid doesn’t appear, open DevTools → Console and ensure this file’s <code>&lt;script&gt;</code> is running and the CSS is loaded.</p>
+
+</body>
+</html>
